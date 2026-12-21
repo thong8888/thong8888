@@ -1,0 +1,104 @@
+{
+  "username": "thong8888",
+  "displayUsername": "HuyThông",
+  "name": "Thông",
+  "role": "DevOps",
+  "location": "Hồ Chí Minh",
+  "avatar": "hinh/avatar.jpg",
+  "about": [
+    {
+      "message": "Quản Lý Thi",
+      "date": "2026-12-01"
+    },
+    {
+      "message": "Docker",
+      "date": "2026-10-15"
+    }
+  ],
+  "stack": [
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css3" },
+    { "name": "JAVASCRIPT", "icon": "javascript" },
+    { "name": "NEXTJS", "icon": "nextdotjs" },
+    { "name": "REACTJS", "icon": "react" },
+    { "name": "SQL", "icon": "mysql" },
+    { "name": "MONGODB", "icon": "mongodb" },
+    { "name": "POSTMAN", "icon": "postman" }
+  ],
+  "projects": [
+    {
+      "repo": "thong8888/portfolio",
+      "url": "https://github.com/thong8888/portfolio",
+      "description": "Personal portfolio website showcasing DevOps & web projects",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["Portfolio", "Web", "UI"]
+    },
+    {
+      "repo": "thong8888/card-game",
+      "url": "https://github.com/thong8888/card-game",
+      "description": "Interactive card game built with modern web technologies",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["Game", "JavaScript", "Interactive"]
+    },
+    {
+      "repo": "thong8888/card-flip-game",
+      "url": "https://github.com/thong8888/card-flip-game",
+      "description": "Game Lật Thẻ Bài - Memory Card Game built with Next.js & TypeScript",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["Next.js", "TypeScript", "Game"]
+    },
+    {
+      "repo": "Languages & Communication",
+      "url": "https://github.com/thong8888",
+      "description": "Main languages: Vietnamese (Native), English (Working proficiency)",
+      "language": "Vietnamese / English",
+      "languageColor": "#E1141A",
+      "tags": ["Vietnamese", "English", "DevOps"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sublabel": "thong8888",
+      "url": "https://github.com/thong8888",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "thong-huy",
+      "url": "https://www.linkedin.com/in/thong-huy-628996260/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sublabel": "huythong8888@gmail.com",
+      "url": "mailto:huythong8888@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Portfolio",
+      "sublabel": "thong8888/portfolio",
+      "url": "https://github.com/thong8888/portfolio",
+      "icon": "vercel"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#ECFBF7",
+      "border": "#C5EAE0",
+      "text": "#0B1E1A",
+      "secondary": "#4E736B",
+      "squares": ["#DCF2EC", "#A7E3D5", "#4CC3AE", "#0D9488", "#065F5B"]
+    },
+    "dark": {
+      "card": "#081412",
+      "border": "#17332E",
+      "text": "#ECFBF7",
+      "secondary": "#85ABA3",
+      "squares": ["#0E2420", "#114B44", "#0D8276", "#14B8A6", "#5EEAD4"]
+    }
+  }
+}
