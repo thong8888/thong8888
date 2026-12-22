@@ -32,7 +32,7 @@
     <text class="sec" x="32" y="38" font-size="14" font-weight="700">GITHUB STATS</text>
     
     <rect class="blk" x="55" y="244" width="48" height="16" rx="3" fill="#A7E3D5" style="animation-delay:0.00s"/><rect class="blk" x="55" y="224" width="48" height="16" rx="3" fill="#A7E3D5" style="animation-delay:0.05s"/><rect class="blk" x="55" y="204" width="48" height="16" rx="3" fill="#A7E3D5" style="animation-delay:0.10s"/><rect class="blk" x="55" y="184" width="48" height="16" rx="3" fill="#4CC3AE" style="animation-delay:0.15s"/><rect class="blk" x="55" y="164" width="48" height="16" rx="3" fill="#4CC3AE" style="animation-delay:0.20s"/><rect class="blk" x="55" y="144" width="48" height="16" rx="3" fill="#0D9488" style="animation-delay:0.25s"/><rect class="blk" x="55" y="124" width="48" height="16" rx="3" fill="#0D9488" style="animation-delay:0.30s"/><rect class="blk" x="55" y="104" width="48" height="16" rx="3" fill="#065F5B" style="animation-delay:0.35s"/><rect class="blk" x="55" y="84" width="48" height="16" rx="3" fill="#065F5B" style="animation-delay:0.40s"/>
-      <text class="txt" x="79" y="74" font-size="14" font-weight="700" text-anchor="middle">226</text>
+      <text class="txt" x="79" y="74" font-size="14" font-weight="700" text-anchor="middle">228</text>
       <text class="sec" x="79" y="292" font-size="13" text-anchor="middle">Commits</text>
     <rect class="blk" x="159" y="244" width="48" height="16" rx="3" fill="#A7E3D5" style="animation-delay:0.15s"/><rect class="blk" x="159" y="224" width="48" height="16" rx="3" fill="#A7E3D5" style="animation-delay:0.20s"/>
       <text class="txt" x="183" y="214" font-size="14" font-weight="700" text-anchor="middle">2</text>
